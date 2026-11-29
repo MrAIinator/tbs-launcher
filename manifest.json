@@ -8,7 +8,7 @@
   "notesEn": "TBS Liminal 0.9.22: fixed a crash when opening the singleplayer world list.",
   "packName": "The Broken Script Enhanced",
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
-  "packVersion": "1.0.22",
+  "packVersion": "1.0.23",
   "server": {
     "host": "202.181.188.169",
     "port": 25841
