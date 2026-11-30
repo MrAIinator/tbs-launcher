@@ -10,8 +10,8 @@
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
   "packVersion": "1.0.22",
   "server": {
-    "host": "202.181.188.169",
-    "port": 25841
+    "host": "107.161.154.245",
+    "port": 25893
   },
   "statsUrl": "http://ip202-181-188-169.joinserver.xyz:25796"
 }
