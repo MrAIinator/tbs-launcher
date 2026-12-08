@@ -4,11 +4,11 @@
   "manifestUrl": "https://raw.githubusercontent.com/MrAIinator/tbs-launcher/main/manifest.json",
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
-  "notes": "TBS Liminal 0.9.27: проходы между локациями теперь живые — рама, сквозь которую видно настоящую ту сторону (мод Immersive Portals), и встречаются втрое реже. «Протечка» (путь в лиминал из обычного мира) быстрее и заметнее, в финале земля уходит из-под ног. Переходы между уровнями больше не подвешивают сервер, ур. 57 легче.",
+  "notes": "TBS Liminal 0.9.28: у всех монстров лиминала свои новые звуки; в сырых, ржавых, мрачных и пыльных уровнях монстры выглядят и звучат по-своему. Кабельщик больше не висит над самой головой — потолки в его уровнях выше.",
   "notesEn": "## TBS Launcher 1.2.6\n\n**Fixed:** if the mods folder has several versions of the same mod (left over from older packs), the launcher now keeps one before starting the game and moves the extra copies to `mods-old`. Nothing is deleted. This fixes crashes caused by duplicate mods.",
   "packName": "The Broken Script Enhanced",
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
-  "packVersion": "1.0.27",
+  "packVersion": "1.0.28",
   "server": {
     "host": "107.161.154.245",
     "port": 25893
