@@ -4,11 +4,11 @@
   "manifestUrl": "https://raw.githubusercontent.com/MrAIinator/tbs-launcher/main/manifest.json",
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
-  "notes": "Исправлен вылет при входе в мир: мод Immersive Portals несовместим со сборкой и убран. Проходы между локациями снова обычные.",
+  "notes": "TBS Liminal 0.9.30: на складах и в магазинах ровные стопки своих ящиков и коробок вместо висящих груд; ночной магазин снова плотно заставлен.",
   "notesEn": "## TBS Launcher 1.2.6\n\n**Fixed:** if the mods folder has several versions of the same mod (left over from older packs), the launcher now keeps one before starting the game and moves the extra copies to `mods-old`. Nothing is deleted. This fixes crashes caused by duplicate mods.",
   "packName": "The Broken Script Enhanced",
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
-  "packVersion": "1.0.30",
+  "packVersion": "1.0.31",
   "server": {
     "host": "107.161.154.245",
     "port": 25893
