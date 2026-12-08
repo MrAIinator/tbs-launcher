@@ -4,11 +4,11 @@
   "manifestUrl": "https://raw.githubusercontent.com/MrAIinator/tbs-launcher/main/manifest.json",
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
-  "notes": "TBS Liminal 0.9.24: «взглядовые» монстры (манекены, пугала и др.) больше не замирают, если подойти к ним вплотную, — атакуют, пока не отойдёшь на 10 блоков. + Moderner Beta.",
+  "notes": "TBS Liminal 0.9.26: в лиминале появились свои блоки — штукатурка, лампы, доски, кирпич, терраццо, стекло, фонари, ограды и стальная дверь лифта (свои текстуры с красными акцентами). Ванильные блоки в лиминале больше ничего не дропают — фарм закрыт.",
   "notesEn": "## TBS Launcher 1.2.6\n\n**Fixed:** if the mods folder has several versions of the same mod (left over from older packs), the launcher now keeps one before starting the game and moves the extra copies to `mods-old`. Nothing is deleted. This fixes crashes caused by duplicate mods.",
   "packName": "The Broken Script Enhanced",
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
-  "packVersion": "1.0.25",
+  "packVersion": "1.0.26",
   "server": {
     "host": "107.161.154.245",
     "port": 25893
