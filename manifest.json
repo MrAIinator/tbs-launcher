@@ -8,7 +8,7 @@
   "notesEn": "## TBS Launcher 1.2.7\n\n**New \"Corridor\" look:** a live background with four levels, a new layout, the Play button as an exit sign, and news on the main screen.\n\nTBS Liminal 0.9.55: doors that open onto another place, a message journal in the pause menu, no more getting stuck in walls.",
   "packName": "The Broken Script Enhanced",
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
-  "packVersion": "1.0.55",
+  "packVersion": "1.0.56",
   "server": {
     "host": "107.161.154.245",
     "port": 25893
