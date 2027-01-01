@@ -4,11 +4,11 @@
   "manifestUrl": "https://raw.githubusercontent.com/MrAIinator/tbs-launcher/main/manifest.json",
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
-  "notes": "TBS Liminal 0.9.57: кнопка «Одиночная игра» рядом с «Играть», мобы больше не издают звук, когда замечают игрока. Лаунчер 1.3.0: оформление «Коридор», папки игры скрыты",
-  "notesEn": "## TBS Launcher 1.3.0\n\n**New \"Corridor\" look:** a live background with four levels, a new layout, the Play button as an exit sign, and news on the main screen.\n\n**Fixed:** the launcher could install a very old pack instead of the current one.\n\n**New:** a Singleplayer button next to Play in the game menu; hostile mobs no longer make a sound when they notice you.\n\nTBS Liminal 0.9.55: doors that open onto another place, a message journal in the pause menu, no more getting stuck in walls.",
+  "notes": "TBS Liminal 0.9.58: музыка на уровнях не замолкает, когда заходит Нулл, его писк убран. Кнопка «Одиночная игра» рядом с «Играть». Лаунчер 1.3.0: оформление «Коридор», папки игры скрыты",
+  "notesEn": "## TBS Launcher 1.3.0\n\n**New \"Corridor\" look:** a live background with four levels, a new layout, the Play button as an exit sign, and news on the main screen.\n\n**Fixed:** the launcher could install a very old pack instead of the current one.\n\n**New:** a Singleplayer button next to Play in the game menu; hostile mobs no longer make a sound when they notice you.\n\n**TBS Liminal 0.9.58:** level music keeps playing when Null joins the server, and his constant whine is gone.\n\nTBS Liminal 0.9.55: doors that open onto another place, a message journal in the pause menu, no more getting stuck in walls.",
   "packName": "The Broken Script Enhanced",
   "packUrl": "https://github.com/MrAIinator/tbs-launcher/raw/refs/heads/main/pack/pack.mrpack",
-  "packVersion": "1.0.58",
+  "packVersion": "1.0.59",
   "server": {
     "host": "107.161.154.245",
     "port": 25893
